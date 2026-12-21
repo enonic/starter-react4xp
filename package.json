@@ -54,7 +54,7 @@
     "glob": "^15",
     "jest-environment-jsdom": "^30.5.2",
     "rimraf": "^6",
-    "sass": "^1",
+    "sass": "^2",
     "sass-loader": "^17",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",

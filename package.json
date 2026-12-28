@@ -43,7 +43,7 @@
     "@enonic-types/lib-value": "^8",
     "@enonic-types/lib-vhost": "^8",
     "@enonic-types/lib-websocket": "^8",
-    "@enonic/react4xp": "^7.0.0",
+    "@enonic/react4xp": "^7.1.0",
     "@eslint/js": "^10.0.1",
     "@swc/core": "^1",
     "@types/css-modules": "^1",
